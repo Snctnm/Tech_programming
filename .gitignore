@@ -1,0 +1,11 @@
+orchestra
+orchestra.exe
+orchestra_asan
+build/
+cmake-build-*/
+.vs/
+.vscode/
+.idea/
+*.suo
+*.user
+*.tmp

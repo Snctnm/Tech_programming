@@ -1,17 +1,22 @@
-#ifndef EXCEPTIONS_H
-#define EXCEPTIONS_H
+#pragma once
 
-#include <exception>
+#include <stdexcept>
 #include <string>
 
-class OrchestraException : public std::exception {
-private:
-    std::string message;
+class ValidationException : public std::runtime_error {
 public:
-    OrchestraException(const std::string& msg) : message(msg) {}
-    const char* what() const noexcept override {
-        return message.c_str();
-    }
+    explicit ValidationException(const std::string& message)
+        : std::runtime_error(message) {}
 };
 
-#endif
+class FileException : public std::runtime_error {
+public:
+    explicit FileException(const std::string& message)
+        : std::runtime_error(message) {}
+};
+
+class InputException : public std::runtime_error {
+public:
+    explicit InputException(const std::string& message)
+        : std::runtime_error(message) {}
+};
