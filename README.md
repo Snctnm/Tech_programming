@@ -4,21 +4,25 @@
 
 ## Сборка через clang
 
+Для сборки проекта выполнить следующую команду:
+
+```bash
 clang++ -std=c++17 -Wall -Wextra -Wpedantic main.cpp Base.cpp Drum.cpp StringInstrument.cpp Wind.cpp Keeper.cpp Input.cpp -o orchestra
+```
 
 ## Файлы
 
-- `Base.h/.cpp` — базовый класс
-- `Drum.h/.cpp` — ударные инструменты
-- `StringInstrument.h/.cpp` — струнные инструменты
-- `Wind.h/.cpp` — духовые инструменты
-- `Keeper.h/.cpp` — динамический контейнер
-- `Input.h/.cpp` — ввод данных
-- `Exceptions.h` — классы исключений
-- `Diagnostics.h` — сообщения о вызовах конструктора и деструктора
-- `main.cpp` — меню и точка входа
+- `Base.h/.cpp` базовый класс
+- `Drum.h/.cpp` ударные инструменты
+- `StringInstrument.h/.cpp` струнные инструменты
+- `Wind.h/.cpp` духовые инструменты
+- `Keeper.h/.cpp` динамический контейнер
+- `Input.h/.cpp` ввод данных
+- `Exceptions.h` классы исключений
+- `Diagnostics.h` сообщения о вызовах конструктора и деструктора
+- `main.cpp` меню и точка входа
 
-## Меню
+## Меню действий программы
 
 1. Добавление инструмента выбранной категории
 2. Просмотр всех инструментов
